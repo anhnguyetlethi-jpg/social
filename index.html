@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noel Master Chef</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+  <section id="gift">
+    <div class="box" id="giftBox" role="button" tabindex="0" aria-label="Gỡ nơ để mở thiệp mời">
+      <div class="bow"><i></i><i></i><b></b></div><div class="lid"></div>
+    </div>
+    <h2 style="font-size:1.8rem">Có một món quà dành cho bạn</h2>
+    <p>Chạm vào chiếc nơ để mở thiệp mời</p>
+  </section>
+
+  <section id="card">
+    <div class="hero">
+      <small>Gửi cả team,</small>
+      <h1>Noel Master Chef</h1>
+      <p>Một đêm Giáng sinh với hai hoạt động bí mật. Thể lệ sẽ được bật mí vào ngày hẹn, mọi người chuẩn bị quà trước giúp mình nha!</p>
+      <figure class="pol"><img src="assets/team.jpg" alt="Ảnh cả team"></figure>
+    </div>
+
+    <div class="count">
+      <div><strong id="d">0</strong><span>ngày</span></div>
+      <div><strong id="h">0</strong><span>giờ</span></div>
+      <div><strong id="m">0</strong><span>phút</span></div>
+      <div><strong id="s">0</strong><span>giây</span></div>
+    </div>
+
+    <div class="info">
+      <div class="row"><b>Thời gian</b><span>Thứ Ba, 22/12/2026, lúc 18:30</span></div>
+      <div class="row"><b>Địa điểm</b><span>Quán cà phê Linh</span></div>
+      <div class="row"><b>Trang phục</b><span>Thoải mái, thêm chút đỏ hoặc xanh lá cho đúng không khí Noel</span></div>
+    </div>
+
+    <h2>Mỗi người chuẩn bị 2 món quà</h2>
+    <p class="lead">Có 2 hoạt động trong đêm, nội dung và thể lệ từng hoạt động sẽ bật mí vào ngày hẹn.</p>
+    <div class="gifts">
+      <div class="g"><h3>Quà đặc biệt</h3><p>Ngân sách dự kiến từ 100.000 đến 200.000 VNĐ.</p></div>
+      <div class="g"><h3>Quà chung cho cả team</h3><p>Một món quà nhỏ để mọi người cùng nhận và chia sẻ niềm vui Noel.</p></div>
+    </div>
+
+    <h2>Bạn đi được không?</h2>
+    <div class="rsvp">
+      <label for="name">Tên của bạn (đúng tên trong danh sách team)</label>
+      <input type="text" id="name" placeholder="Ví dụ: Dung" autocomplete="given-name">
+      <div class="btns">
+        <button class="btn yes" data-a="yes">Mình sẽ đến</button>
+        <button class="btn no" data-a="no">Tiếc quá, mình bận</button>
+      </div>
+      <div id="result">
+        <p id="resText"></p>
+        <div class="ticket env" id="env">
+          <small>Thiệp mời dành riêng cho</small>
+          <h3 id="tName"></h3>
+          <p>Noel Master Chef</p>
+          <p>18:30, Thứ Ba 22/12/2026</p>
+          <p>Quán cà phê Linh</p>
+          <p class="secret">Nhớ chuẩn bị 2 món quà: một quà đặc biệt (100.000 đến 200.000 VNĐ) và một quà nhỏ chung cho cả team.</p>
+          <div class="sep"></div>
+          <small>Con số bí mật của bạn</small>
+          <div style="margin-top:10px"><button class="btn alt" id="draw">Bóc số bí mật của mình</button></div>
+          <div id="numWrap" style="display:none">
+            <div class="num" id="num" aria-live="polite">?</div>
+            <p class="secret">Giữ kín con số này đến khi chương trình diễn ra nhé. Đừng cho ai xem, kể cả chụp màn hình.</p>
+            <button class="btn no" id="hide">Ẩn số</button>
+          </div>
+        </div>
+        <label for="out" style="margin-top:14px">Tin nhắn xác nhận (không có số bí mật)</label>
+        <textarea id="out" readonly></textarea>
+        <div class="btns"><button class="btn alt" id="copy">Sao chép để gửi cho chủ tiệc</button></div>
+      </div>
+    </div>
+    <footer>Hẹn gặp cả team lúc 18:30 ngày 22/12 nhé 🎁</footer>
+  </section>
+</main>
+
+<script src="js/roster.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
